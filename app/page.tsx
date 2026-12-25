@@ -687,7 +687,7 @@ const deletePost = async (id: String) =>{
 
             {connectionsReceived?.map((con) => (
               <motion.div
-                key={null}
+                key={con.id}
                 initial="rest"
                 whileHover="hover"
                 variants={cardHover}
@@ -723,7 +723,7 @@ const deletePost = async (id: String) =>{
 
             {connections?.map((con) => (
               <motion.div
-                key={null}
+                key={con.id}
                 initial="rest"
                 whileHover="hover"
                 variants={cardHover}
@@ -891,7 +891,7 @@ const deletePost = async (id: String) =>{
 
             {posts?.content?.map((postItem) => (
               <motion.div
-                key={null}
+                key={postItem.id}
                 initial="rest"
                 whileHover="hover"
                 variants={cardHover}
@@ -1054,7 +1054,7 @@ const deletePost = async (id: String) =>{
 
               {conversations?.map((chat) => (
                 <motion.div
-                  key={null}
+                  key={chat.conversationId}
                   initial="rest"
                   whileHover="hover"
                   variants={cardHover}

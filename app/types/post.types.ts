@@ -1,5 +1,5 @@
 export interface PostResponse{
-    id: String,
+    id: string,
     name?: String,
     userId?:String,
     content?: string,

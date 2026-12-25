@@ -1,5 +1,5 @@
 export interface Connection {
-  id: String;
+  id: string;
   addresseeId: String;
   addresseeName: String;
   requesterName: String;

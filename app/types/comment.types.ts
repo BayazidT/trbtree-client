@@ -1,5 +1,5 @@
 export interface PostCommentDTO{
-    id?: String,
+    id?: string,
     comment?: string,
     userId?: String,
     postId?: String
